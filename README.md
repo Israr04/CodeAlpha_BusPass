@@ -23,7 +23,7 @@ Python, Flask, SQLite, HMAC-SHA256, gunicorn, Render (cloud hosting)
 For production, replace SQLite with a hosted PostgreSQL database.
 
 ## Live link
-YOUR_RENDER_LINK_HERE
+https://codealpha-buspass-krw7.onrender.com
 
 ## Author
-Your name, CodeAlpha internship
+Mohammed Israr M, CodeAlpha internship
